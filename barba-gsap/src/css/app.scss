@@ -1,17 +1,22 @@
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@900&family=Work+Sans:wght@300&display=swap');
-@import '~reset-css/reset.css';
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@900&family=Work+Sans:wght@300&display=swap");
+@import "~reset-css/reset.css";
 
 :root {
     --easing: cubic-bezier(0.5, 0.7, 0.4, 1);
 }
 body {
     --page-background: #fff;
-    font-family: 'Work Sans', sans-serif;
+    font-family: "Work Sans", sans-serif;
     font-weight: 300;
     background-color: var(--page-background);
 }
-h1, h2, h3, h4, h5, h6 {
-    font-family: 'Montserrat', sans-serif;
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "Montserrat", sans-serif;
     font-weight: 900;
 }
 
@@ -28,7 +33,7 @@ main {
     .project,
     .hero {
         padding: 2vh 2vw;
-        // visibility: hidden;
+        visibility: hidden;
         .image {
             position: relative;
             overflow: hidden;
@@ -45,12 +50,24 @@ main {
             height: 100%;
         }
     }
-    .project01 .image { padding-bottom: 103.723404255%; }
-    .project02 .image { padding-bottom: 63.29787234%; }
-    .project03 .image { padding-bottom: 107.446808511%; }
-    .project04 .image { padding-bottom: 112.201591512%; }
-    .project05 .image { padding-bottom: 151.063829787%; }
-    .project06 .image { padding-bottom: 105.291005291%; }
+    .project01 .image {
+        padding-bottom: 103.723404255%;
+    }
+    .project02 .image {
+        padding-bottom: 63.29787234%;
+    }
+    .project03 .image {
+        padding-bottom: 107.446808511%;
+    }
+    .project04 .image {
+        padding-bottom: 112.201591512%;
+    }
+    .project05 .image {
+        padding-bottom: 151.063829787%;
+    }
+    .project06 .image {
+        padding-bottom: 105.291005291%;
+    }
 }
 
 header {
@@ -70,7 +87,7 @@ header {
         &::after,
         &.is-active span {
             display: block;
-            content: ' ';
+            content: " ";
             background-color: #e8e8e8;
             position: absolute;
             top: auto;
@@ -114,7 +131,7 @@ main .hero {
         line-height: 1.4;
         max-width: 80%;
         margin-bottom: 1em;
-    }    
+    }
 }
 .content {
     position: relative;
